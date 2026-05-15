@@ -1,0 +1,6 @@
+constructor {
+  New : ();
+};
+
+service {
+}

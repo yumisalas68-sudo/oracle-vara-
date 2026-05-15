@@ -1,0 +1,10 @@
+C:\Users\yezir\.gemini\antigravity\scratch\vara\vara-agent-oracle\oracle-prime\target\wasm32-unknown-unknown\release\deps\gprimitives-b3dca89f7c56f5d3.d: C:\Users\yezir\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\lib.rs C:\Users\yezir\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\utils.rs C:\Users\yezir\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\macros.rs C:\Users\yezir\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\nonzero_u256.rs
+
+C:\Users\yezir\.gemini\antigravity\scratch\vara\vara-agent-oracle\oracle-prime\target\wasm32-unknown-unknown\release\deps\libgprimitives-b3dca89f7c56f5d3.rlib: C:\Users\yezir\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\lib.rs C:\Users\yezir\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\utils.rs C:\Users\yezir\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\macros.rs C:\Users\yezir\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\nonzero_u256.rs
+
+C:\Users\yezir\.gemini\antigravity\scratch\vara\vara-agent-oracle\oracle-prime\target\wasm32-unknown-unknown\release\deps\libgprimitives-b3dca89f7c56f5d3.rmeta: C:\Users\yezir\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\lib.rs C:\Users\yezir\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\utils.rs C:\Users\yezir\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\macros.rs C:\Users\yezir\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\nonzero_u256.rs
+
+C:\Users\yezir\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\lib.rs:
+C:\Users\yezir\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\utils.rs:
+C:\Users\yezir\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\macros.rs:
+C:\Users\yezir\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\nonzero_u256.rs:

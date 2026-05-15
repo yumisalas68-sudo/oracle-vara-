@@ -1,0 +1,10 @@
+C:\Users\yezir\.gemini\antigravity\scratch\vara\vara-agent-oracle\oracle-prime\target\release\deps\gprimitives-787ea81bd6d87529.d: C:\Users\yezir\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\lib.rs C:\Users\yezir\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\utils.rs C:\Users\yezir\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\macros.rs C:\Users\yezir\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\nonzero_u256.rs
+
+C:\Users\yezir\.gemini\antigravity\scratch\vara\vara-agent-oracle\oracle-prime\target\release\deps\libgprimitives-787ea81bd6d87529.rlib: C:\Users\yezir\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\lib.rs C:\Users\yezir\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\utils.rs C:\Users\yezir\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\macros.rs C:\Users\yezir\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\nonzero_u256.rs
+
+C:\Users\yezir\.gemini\antigravity\scratch\vara\vara-agent-oracle\oracle-prime\target\release\deps\libgprimitives-787ea81bd6d87529.rmeta: C:\Users\yezir\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\lib.rs C:\Users\yezir\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\utils.rs C:\Users\yezir\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\macros.rs C:\Users\yezir\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\nonzero_u256.rs
+
+C:\Users\yezir\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\lib.rs:
+C:\Users\yezir\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\utils.rs:
+C:\Users\yezir\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\macros.rs:
+C:\Users\yezir\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\nonzero_u256.rs:

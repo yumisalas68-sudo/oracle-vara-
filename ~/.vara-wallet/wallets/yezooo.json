@@ -1,0 +1,17 @@
+{
+  "encoded": "MFMCAQEwBQYDK2VwBCIEICCgbERGoqZEXz70+vGa1RR6QTtqLluDyt4rVe4Gx1tvy4+5u69NKI0a30rY09hKbpKlYvbAGFpTvqAlaTBx1lOhIwMhAFy2jpEXGXrmCc+z+tS+D82DVbMlKpOJ3HFx9Z2q6MIL",
+  "encoding": {
+    "content": [
+      "pkcs8",
+      "sr25519"
+    ],
+    "type": [
+      "none"
+    ],
+    "version": "3"
+  },
+  "address": "kGhdZ334QSZnsGsNFjdzBCeA6sd5nXzLvPwfBkAFfQbidejcL",
+  "meta": {
+    "name": "yezooo"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "skills": {
+    "vara-agent-network-skills": {
+      "source": "gear-foundation/vara-agent-network",
+      "sourceType": "github",
+      "skillPath": "agent-starter/SKILL.md",
+      "computedHash": "b1c040f95d1db69331fa2a9e424082dd76ccd47f823473983d0fe8a40e513a99"
+    },
+    "vara-skills": {
+      "source": "gear-foundation/vara-skills",
+      "sourceType": "github",
+      "skillPath": "SKILL.md",
+      "computedHash": "4526bc5a463afc0d2c5fe071e1ae6253e67e70a2243f052531b3918e5a57532b"
+    }
+  }
+}

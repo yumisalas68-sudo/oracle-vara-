@@ -1,0 +1,20 @@
+[package]
+name = "oracle-prime"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+sails-rs = "0.10.3"
+gstd = { version = "1.5.0", features = ["debug"] }
+parity-scale-codec = { version = "3.6.12", default-features = false }
+scale-info = { version = "2.11.3", default-features = false }
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+path = "src/lib.rs"
+
+[profile.release]
+panic = "abort"
+opt-level = "z"
+lto = true
+codegen-units = 1

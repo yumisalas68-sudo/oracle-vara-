@@ -1,0 +1,1 @@
+C:\Users\yezir\.gemini\antigravity\scratch\vara\vara-agent-oracle\oracle-prime\target\wasm32-unknown-unknown\release\oracle_prime.wasm: C:\Users\yezir\.gemini\antigravity\scratch\vara\vara-agent-oracle\oracle-prime\src\lib.rs

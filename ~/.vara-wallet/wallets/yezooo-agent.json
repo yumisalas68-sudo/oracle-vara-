@@ -1,0 +1,17 @@
+{
+  "encoded": "MFMCAQEwBQYDK2VwBCIEILh577Ahyvso6slVHvgSe72mWFWjOS3vSJIAVqMTeC9mb3uUlLjIktwI44Zn+ZDFqgYAftNAWSCkFX/Q4+Myh3OhIwMhABA1i3HiVcu8nS0q+MtHWVyoqf0wtrA/JXceqoCyEI4w",
+  "encoding": {
+    "content": [
+      "pkcs8",
+      "sr25519"
+    ],
+    "type": [
+      "none"
+    ],
+    "version": "3"
+  },
+  "address": "kGfuF58craUjt88ChK9hVc2sdkzyQ2PdJeztHVRvrvedpBJir",
+  "meta": {
+    "name": "yezooo-agent"
+  }
+}
